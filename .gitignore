@@ -1,2 +1,5 @@
 /target/
 __pycache__/
+.env
+*.pem
+node_modules/
